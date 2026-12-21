@@ -38,7 +38,7 @@ export const pt = {
     languages: 'Idiomas',
   },
   hero: {
-    imageAlt: 'Retrato de Alan Diogo, de camisa preta, sobre fundo claro',
+    imageAlt: 'Retrato de Alan Diogo, de óculos e camisa clara, sobre fundo cinza',
     lede: 'Software Engineer no Brasil (UTC-3), aberto a vagas full remote. Construo produtos tipados com TypeScript, React, Next.js, Node.js e Python, incluindo fluxos com LLMs e IA, do banco ao deploy.',
     viewProjects: 'Ver projetos',
     contact: 'Falar comigo',

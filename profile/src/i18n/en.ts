@@ -38,7 +38,7 @@ export const en = {
     languages: 'Languages',
   },
   hero: {
-    imageAlt: 'Portrait of Alan Diogo in a black shirt, on a light background',
+    imageAlt: 'Portrait of Alan Diogo with glasses and a light shirt, on a gray background',
     lede: 'Software Engineer in Brazil (UTC-3), open to full-remote roles. I build typed products with TypeScript, React, Next.js, Node.js, and Python, including LLM and AI workflows, from the database to deployment.',
     viewProjects: 'View projects',
     contact: 'Get in touch',
