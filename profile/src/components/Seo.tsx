@@ -35,7 +35,6 @@ function jsonLd(messages: Dictionary) {
         image: [`${siteUrl}${ogImagePath}`, `${siteUrl}/images/alan-diogo.webp`],
         email: contact.email,
         address: { '@type': 'PostalAddress', addressCountry: 'BR' },
-        worksFor: { '@type': 'Organization', name: 'Astrocode' },
         alumniOf: { '@type': 'CollegeOrUniversity', name: messages.education.school },
         knowsLanguage: ['pt-BR', 'en'],
         sameAs: [contact.github, contact.linkedin],

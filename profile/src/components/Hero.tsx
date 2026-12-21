@@ -4,7 +4,7 @@ import { useI18n } from '../i18n/context';
 import Button from './Button';
 
 export default function Hero() {
-  const { sections, hero } = useI18n();
+  const { role, sections, hero } = useI18n();
 
   return (
     <section id={sections.home} aria-labelledby={`${sections.home}-heading`} className="section-anchor px-4 pb-8 pt-24 sm:px-6 md:pb-12 md:pt-28">
@@ -25,6 +25,7 @@ export default function Hero() {
         >
           {personName}
         </h1>
+        <p className="mt-4 font-mono text-sm uppercase tracking-[0.16em] text-brand-text">{role}</p>
         <p className="mt-4 max-w-2xl text-lg leading-[1.6] text-ink sm:text-xl">{hero.lede}</p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">

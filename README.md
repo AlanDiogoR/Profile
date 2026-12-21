@@ -1,6 +1,6 @@
 # Portfólio — Alan Diogo
 
-Portfólio de **Alan Diogo**, desenvolvedor full stack júnior no Brasil (UTC-3), aberto a vagas remotas, e estudante de Engenharia de Software na UTFPR. Inglês em `/`, português do Brasil em `/pt`.
+Portfólio de **Alan Diogo**, Software Engineer · AI & Full-Stack no Brasil (UTC-3), aberto a vagas full remote. Inglês em `/`, português do Brasil em `/pt`.
 
 **Site:** https://alandiogo.vercel.app
 
@@ -22,7 +22,7 @@ Dicionários tipados em `src/i18n/`. Não há redirecionamento por `Accept-Langu
 
 | Projeto | O que é | Links |
 |---|---|---|
-| Grivy | Controle financeiro: Spring Boot + Nuxt/Vue | [site](https://grivy.netlify.app) · [vídeo](https://youtu.be/ZRDuhOfDv9A) · [código](https://github.com/AlanDiogoR/Desafio-Astrocode) |
+| Grivy | Controle financeiro: Spring Boot + Nuxt/Vue | [site](https://grivy.netlify.app) · [vídeo](https://youtu.be/ZRDuhOfDv9A) · [código](https://github.com/AlanDiogoR/grivy) |
 | Mood Sharing | App React Native/Expo + API Node.js/Express/MongoDB | [código](https://github.com/AlanDiogoR/Mood-Sharing) |
 | CodeLeap Network | Rede social (teste técnico): React, Redux Toolkit, Firebase | [site](https://code-leap-test-tau.vercel.app) · [código](https://github.com/AlanDiogoR/CodeLeap-test) |
 | Verdan (TCC) | E-commerce full stack com painel em Electron | [código](https://github.com/AlanDiogoR/TCC) |

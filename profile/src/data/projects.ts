@@ -31,7 +31,7 @@ export interface ProjectMeta {
  * Seis projetos em destaque, por completude e sinal para recrutador.
  * O restante (exercícios de curso e estudos menores) fica recolhido.
  * Textos ficam nos dicionários. Fora desta lista: Lúcio, Bike Center,
- * Kabeção/Cabeção, Prumo, o repositório especial do perfil e forks.
+ * Kabeção/Cabeção, o repositório especial do perfil e forks.
  */
 export const featuredProjects: readonly ProjectMeta[] = [
   {
@@ -41,7 +41,7 @@ export const featuredProjects: readonly ProjectMeta[] = [
     links: [
       { id: 'live', url: 'https://grivy.netlify.app' },
       { id: 'video', url: 'https://youtu.be/ZRDuhOfDv9A' },
-      { id: 'code', url: 'https://github.com/AlanDiogoR/Desafio-Astrocode' },
+      { id: 'code', url: 'https://github.com/AlanDiogoR/grivy' },
     ],
   },
   {

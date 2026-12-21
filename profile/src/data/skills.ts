@@ -5,7 +5,7 @@ export const skills = [
   },
   {
     id: 'back',
-    tech: ['Node.js', 'Express', 'Java 21', 'Spring Boot', 'Spring Security', 'JWT'],
+    tech: ['Node.js', 'Express', 'Python', 'Java 21', 'Spring Boot', 'Spring Security', 'JWT'],
   },
   {
     id: 'dados',

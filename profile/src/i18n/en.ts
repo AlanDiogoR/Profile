@@ -6,14 +6,14 @@ export const en = {
   htmlLang: 'en',
   ogLocale: 'en_US',
   path: '/',
-  role: 'Junior Full-Stack Developer',
+  role: 'Software Engineer · AI & Full-Stack',
   skipToContent: 'Skip to content',
   seo: {
-    title: 'Alan Diogo | Junior Full-Stack Developer — Portfolio',
+    title: 'Alan Diogo | Software Engineer · AI & Full-Stack — Portfolio',
     description:
-      'Junior full-stack developer in Brazil (UTC-3), open to remote roles. TypeScript, React, Next.js, Node.js, Java/Spring, Angular, and React Native.',
+      'Software Engineer focused on AI and full-stack work, based in Brazil (UTC-3) and open to full-remote roles. TypeScript, React, Next.js, Node.js, Python, and LLM workflows.',
     ogImageAlt:
-      'Dark card with Alan Diogo’s name, the junior full-stack role, UTFPR, and a short technology list.',
+      'Dark card with Alan Diogo’s name, the Software Engineer · AI & Full-Stack role, and a short technology list.',
   },
   education: {
     school: 'Federal University of Technology – Paraná',
@@ -39,7 +39,7 @@ export const en = {
   },
   hero: {
     imageAlt: 'Portrait of Alan Diogo in a black shirt, on a light background',
-    lede: 'Junior full-stack developer in Brazil (UTC-3), open to remote roles. I build REST APIs, typed front ends, and mobile apps, from the database to deployment.',
+    lede: 'Software Engineer in Brazil (UTC-3), open to full-remote roles. I build typed products with TypeScript, React, Next.js, Node.js, and Python, including LLM and AI workflows, from the database to deployment.',
     viewProjects: 'View projects',
     contact: 'Get in touch',
   },
@@ -59,21 +59,21 @@ export const en = {
   },
   about: {
     eyebrow: 'About',
-    body: 'Software Engineering student at UTFPR (2025 – expected January 2029) and a software developer at Astrocode, working as an independent contractor since October 2026. I work with Java, Spring Boot, Angular, and PL/SQL, and I review and test code generated with Claude before it ships. I also hold a technical degree in IT and Systems Development (2021–2023). English: upper-intermediate (B2). I read documentation, review code, and write in English.',
+    body: 'Software Engineer focused on AI and full-stack delivery. Since October 2026 I work as an independent contractor, remote, shipping front-end and back-end features and reviewing AI-generated code before it ships. I work with TypeScript, React, Next.js, Node.js, Python, Java, and LLM workflows. English: upper-intermediate (B2). I read documentation, review code, and write in English.',
   },
   timeline: {
     labels: { work: 'Experience', education: 'Education', project: 'Project' },
     externalLink: ' (code on GitHub, opens in a new tab)',
     items: {
-      astrocode: {
+      'independent-contractor': {
         year: 'Oct 2026 – present',
-        title: 'Astrocode — Software Developer (contract)',
+        title: 'Software Engineer — Independent Contractor (remote)',
         description:
-          'Independent contractor. Java, Spring Boot, Angular, and PL/SQL. I review and test AI-generated code (Claude) before it ships.',
+          'Java, Spring Boot, Angular, TypeScript, and PL/SQL. I review and test AI-generated code before it ships.',
       },
       utfpr: {
         year: '2025 – expected Jan 2029',
-        title: 'B.S. in Software Engineering, UTFPR Cornélio Procópio',
+        title: 'B.S. in Software Engineering — UTFPR',
         description: 'Coursework and projects in the UTF-Projetos repository.',
       },
       grivy: {
@@ -96,24 +96,24 @@ export const en = {
   skillsSection: {
     eyebrow: 'Stack',
     title: 'Technologies I actually use',
-    intro: 'Taken from my public repositories. Angular and PL/SQL come from my current role at Astrocode, not from a public repo.',
+    intro: 'Taken from my public repositories and current independent contractor work. Angular, PL/SQL, and Python support full-stack and AI delivery.',
     seenIn: 'Seen in:',
     techOf: (title) => `Technologies in ${title}`,
     groups: {
       front: {
         title: 'Front-end',
         description: 'Responsive, accessible, typed interfaces.',
-        evidence: 'Grivy, CodeLeap Network, Verdan, and IShop. Angular: Astrocode (current role).',
+        evidence: 'Grivy, CodeLeap Network, Verdan, and IShop. Angular: current independent contractor work.',
       },
       back: {
         title: 'Back-end',
         description: 'REST APIs with authentication, validation, and clear layers.',
-        evidence: 'Mood Sharing, Grivy, Verdan, and Astrocode (current role).',
+        evidence: 'Mood Sharing, Grivy, and Verdan. Java, Spring Boot, and Python: current work and public APIs.',
       },
       dados: {
         title: 'Databases',
         description: 'Modeling, migrations, and both relational and NoSQL storage.',
-        evidence: 'Grivy, Mood Sharing, and CodeLeap Network. PL/SQL: Astrocode (current role).',
+        evidence: 'Grivy, Mood Sharing, and CodeLeap Network. PL/SQL: current independent contractor work.',
       },
       mobile: {
         title: 'Mobile',
@@ -127,7 +127,7 @@ export const en = {
       },
       base: {
         title: 'Foundations',
-        description: 'Degree work: algorithms, data structures, OOP, and parallelism.',
+        description: 'Algorithms, data structures, OOP, and parallelism.',
         evidence: 'UTF-Projetos.',
       },
     },
@@ -148,13 +148,13 @@ export const en = {
   },
   projects: {
     grivy: {
-      kind: 'Personal finance · Astrocode challenge',
+      kind: 'Personal finance · full-stack',
       description:
         'Accounts, transactions, credit cards, and savings goals, with a published front end and its own REST API.',
       highlights: [
         'API in Java 21 and Spring Boot 4, with Spring Security, JWT, JPA, and Flyway migrations',
         'Front end in Nuxt 4 and Vue 3, with Vuetify, Pinia, and TanStack Query',
-        'Tests with JUnit and Vitest, plus Docker and CI on GitHub Actions',
+        'WhatsApp webhook and OpenAI in the message-to-transaction flow, plus JUnit, Vitest, Docker, and CI',
       ],
       note: 'The front end is published. The API is offline, so login and the dashboard may not work.',
       imageAlt: 'Grivy home page with a headline about not knowing where your money goes',
@@ -254,7 +254,7 @@ export const en = {
         'Ignite Time screen with the logo, timer and history icons, a task field, a zeroed countdown, and a Start button',
     },
     'utf-projetos': {
-      kind: 'Degree work · Software Engineering, UTFPR',
+      kind: 'Coursework · algorithms, OOP, and concurrency',
       description:
         'Coursework by subject, from exercises in C to a published site and concurrency experiments.',
       highlights: [
@@ -307,9 +307,9 @@ export const en = {
       ],
     },
     'exercicios-pdf': {
-      kind: 'Programming logic · UTFPR',
+      kind: 'Programming logic worksheets',
       description:
-        'UTFPR programming-logic worksheets, grouped into decision, repetition, and sequence, with HTML pages.',
+        'Programming-logic worksheets, grouped into decision, repetition, and sequence, with HTML pages.',
       highlights: ['Conditionals, loops, and sequences', 'HTML, CSS, and JavaScript pages next to the PDFs'],
     },
     portfolio: {
