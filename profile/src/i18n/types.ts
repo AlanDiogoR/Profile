@@ -1,6 +1,6 @@
 import type { ProjectId, ProjectLinkId } from '../data/projects';
 import type { SkillId } from '../data/skills';
-import type { TimelineId, TimelineType } from '../data/timeline';
+import type { TimelineId, TimelineType, WorkTimelineId } from '../data/timeline';
 
 type NotedProjectId =
   | 'mood-sharing'
@@ -21,6 +21,10 @@ type ImagedProjectId =
   | 'todo-list'
   | 'coffee-delivery'
   | 'pomodoro';
+
+export type TimelineCopy<Id extends TimelineId> = { year: string; title: string } & (Id extends WorkTimelineId
+  ? { bullets: readonly [string, ...string[]] }
+  : { description: string });
 
 interface ProjectCopyBase {
   kind: string;
@@ -93,7 +97,7 @@ export interface Dictionary {
   timeline: {
     labels: Record<TimelineType, string>;
     externalLink: string;
-    items: Record<TimelineId, { year: string; title: string; description: string }>;
+    items: { [Id in TimelineId]: TimelineCopy<Id> };
   };
   skillsSection: {
     eyebrow: string;

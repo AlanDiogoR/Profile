@@ -30,8 +30,7 @@ export interface ProjectMeta {
 /**
  * Seis projetos em destaque, por completude e sinal para recrutador.
  * O restante (exercícios de curso e estudos menores) fica recolhido.
- * Textos ficam nos dicionários. Fora desta lista: Lúcio, Bike Center,
- * Kabeção/Cabeção, o repositório especial do perfil e forks.
+ * Textos ficam nos dicionários. Projetos de clientes e forks ficam fora desta lista.
  */
 export const featuredProjects: readonly ProjectMeta[] = [
   {

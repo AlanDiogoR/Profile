@@ -66,10 +66,28 @@ export const en = {
     externalLink: ' (code on GitHub, opens in a new tab)',
     items: {
       'independent-contractor': {
-        year: 'Oct 2026 – present',
-        title: 'Software Engineer — Independent Contractor (remote)',
-        description:
-          'Java, Spring Boot, Angular, TypeScript, and PL/SQL. I review and test AI-generated code before it ships.',
+        year: 'Oct 2026 – Present',
+        title: 'Software Engineer — Independent Contractor (Remote)',
+        bullets: [
+          'Develop and maintain front-end features in Angular and in React with TypeScript, and back-end features in Java with Spring Boot, in a production codebase.',
+          'Trace failures from application logs, fix the root cause, and deliver the change through Git.',
+          'Write and maintain PL/SQL on the Oracle database behind the application, and follow services deployed on AWS EC2.',
+          'Use AI-assisted development with Claude to speed up implementation and debugging, then review and test the generated code before release.',
+          'Built part of a shared business-rules module in pure TypeScript, without database, framework or DOM dependencies, so the same rules can run in serverless functions and background jobs.',
+          'Built features for a shared React component library, including typed sorting for a data table and type generation from OpenAPI. Diagnosed an existing sorting bug and kept that fix outside the feature so production behavior did not change.',
+        ],
+      },
+      'self-employed': {
+        year: 'Mar 2024 – Sep 2026',
+        title: 'Full-Stack Software Engineer — Self-Employed (Remote)',
+        bullets: [
+          'Built and maintained websites and e-commerce systems for five small businesses in retail, automotive, e-commerce and energy, working remotely and self-employed.',
+          'Built a storefront in Next.js, React and TypeScript with catalog search and filters, product pages, a persisted cart and WhatsApp contact, connected to a Node.js and Express REST API with Prisma and MongoDB.',
+          'Implemented JWT and bcrypt authentication on that API, hardened it with Helmet and rate limiting, and validated checkout prices on the server.',
+          'Built contact pages in Next.js 14 that send the visitor to WhatsApp, maps or social channels in one tap, with each click recorded as an event in the Google Tag Manager dataLayer.',
+          'Added technical SEO on these sites: metadata and canonical tags per route, sitemap, robots.txt, and JSON-LD for local-business and product pages.',
+          'Covered interface and API behavior with Vitest, ran lint, tests and production builds on GitHub Actions, and packaged the API with Docker.',
+        ],
       },
       utfpr: {
         year: '2025 – expected Jan 2029',
