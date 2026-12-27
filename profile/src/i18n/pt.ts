@@ -68,8 +68,26 @@ export const pt = {
       'independent-contractor': {
         year: 'Out 2026 – atual',
         title: 'Software Engineer — Independent Contractor (remoto)',
-        description:
-          'Java, Spring Boot, Angular, TypeScript e PL/SQL. Reviso e testo código gerado por IA antes da entrega.',
+        bullets: [
+          'Desenvolvo e mantenho funcionalidades de front-end em Angular e em React com TypeScript, e de back-end em Java com Spring Boot, em uma base de código em produção.',
+          'Investigo falhas a partir dos logs da aplicação, corrijo a causa raiz e entrego a mudança pelo Git.',
+          'Escrevo e mantenho PL/SQL no banco Oracle da aplicação e acompanho serviços publicados na AWS EC2.',
+          'Uso desenvolvimento assistido por IA com o Claude para acelerar implementação e debug, e reviso e testo o código gerado antes da entrega.',
+          'Construí parte de um módulo compartilhado de regras de negócio em TypeScript puro, sem dependência de banco, framework ou DOM, para as mesmas regras rodarem em funções serverless e jobs em segundo plano.',
+          'Construí funcionalidades para uma biblioteca compartilhada de componentes React, incluindo ordenação tipada de tabela de dados e geração de tipos a partir de OpenAPI. Diagnostiquei um bug de ordenação que já existia e deixei essa correção fora da funcionalidade, para não mudar o comportamento em produção.',
+        ],
+      },
+      'self-employed': {
+        year: 'Mar 2024 – Set 2026',
+        title: 'Full-Stack Software Engineer — Self-Employed (remoto)',
+        bullets: [
+          'Construí e mantive sites e sistemas de e-commerce para cinco pequenos negócios de varejo, automotivo, e-commerce e energia, de forma remota e autônoma.',
+          'Construí uma vitrine em Next.js, React e TypeScript com busca e filtro no catálogo, página de produto, carrinho persistido e contato por WhatsApp, ligada a uma API REST em Node.js e Express com Prisma e MongoDB.',
+          'Implementei autenticação com JWT e bcrypt nessa API, reforcei com Helmet e rate limiting, e validei no servidor o preço do checkout.',
+          'Construí páginas de contato em Next.js 14 que levam o visitante ao WhatsApp, ao mapa ou às redes em um toque, com cada clique registrado como evento no dataLayer do Google Tag Manager.',
+          'Incluí SEO técnico nesses sites: metadata e canonical por rota, sitemap, robots.txt e JSON-LD para negócio local e páginas de produto.',
+          'Cobri o comportamento da interface e da API com Vitest, rodei lint, testes e build de produção no GitHub Actions, e empacotei a API com Docker.',
+        ],
       },
       utfpr: {
         year: '2025 – previsão jan/2029',

@@ -33,7 +33,15 @@ export default function Timeline() {
                   text.title
                 )}
               </h3>
-              <p className="mt-2 max-w-2xl text-base leading-[1.6] text-muted">{text.description}</p>
+              {'bullets' in text ? (
+                <ul className="mt-2 max-w-2xl list-disc space-y-1.5 pl-5 text-base leading-[1.6] text-muted">
+                  {text.bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="mt-2 max-w-2xl text-base leading-[1.6] text-muted">{text.description}</p>
+              )}
             </div>
           </li>
         );
